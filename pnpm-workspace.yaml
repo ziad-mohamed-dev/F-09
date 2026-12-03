@@ -1,3 +1,7 @@
 allowBuilds:
   sharp: false
   unrs-resolver: false
+minimumReleaseAgeExclude:
+  - '@tanstack/db-ivm@1.0.0-rc.1.5'
+  - '@tanstack/db@1.0.0-rc.1.7'
+  - '@tanstack/react-db@1.0.0-rc.1.7'

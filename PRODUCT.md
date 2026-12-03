@@ -22,4 +22,4 @@ Let customers preorder Coffee of the Day and see its pickup status. A reviewer c
 - Start staff with an empty queue. Each order progresses from New to Preparing to Ready, one step at a time.
 - Use mock orders that persist on refresh and sync across tabs in the same browser. No backend or accounts.
 - Show limited availability as copy, not as a live count or inventory rule. No online payments.
-- Use Arabic right-to-left layouts. Keep status readable without animation and respect reduced motion. No video or cinematic scrolling.
+- Use Arabic right-to-left layouts. Keep status readable without animation. No video or cinematic scrolling.

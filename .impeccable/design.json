@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-23T00:40:07+02:00",
+  "title": "Design System: Rokn",
+  "extensions": {
+    "breakpoints": [{ "name": "split-layout", "value": "768px" }],
+    "typographyMeta": {
+      "display": { "displayName": "Arabic display", "purpose": "Responsive Coffee of the Day heading in the product panel." },
+      "label": { "displayName": "Form label", "purpose": "shadcn field labels on phones and desktops." }
+    }
+  },
+  "components": [
+    {
+      "name": "Preorder confirmation",
+      "kind": "button",
+      "refersTo": "primary-button",
+      "description": "Full-width plum action with cream Arabic text.",
+      "html": "<button class=\"ds-primary\" dir=\"rtl\">تأكيد الطلب</button>",
+      "css": ".ds-primary{width:100%;min-height:3rem;padding-inline:.625rem;border:1px solid transparent;border-radius:var(--radius,.625rem);background:var(--primary,oklch(0.34468 0.07382 359.292));color:var(--primary-foreground,oklch(0.93691 0.03452 78.673));font-family:var(--font-noto-sans-arabic,'Noto Sans Arabic',Tahoma,sans-serif);font-size:.875rem;font-weight:500;outline:none}.ds-primary:enabled{cursor:pointer}.ds-primary:hover:enabled{background:color-mix(in oklab,var(--primary,oklch(0.34468 0.07382 359.292)) 80%,transparent)}.ds-primary:focus-visible{border-color:var(--ring,oklch(0.34468 0.07382 359.292));box-shadow:0 0 0 3px color-mix(in oklab,var(--ring,oklch(0.34468 0.07382 359.292)) 50%,transparent)}.ds-primary:active:enabled{transform:translateY(1px)}.ds-primary:disabled{pointer-events:none;opacity:.5}@media(min-width:48rem){.ds-primary{min-height:3.5rem}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Counter Wrap",
+    "overview": "The interface borrows its colors and textures from a café counter. Plum ties the wordmark and primary action together; oatmeal paper gives the form a quiet, warm surface. Product photography and torn paper belong to the preorder screen. Tracking screens and the staff queue inherit the typography and palette, not the photo or the split layout.",
+    "dos": [
+      "Do keep Arabic labels, prices, and actions as live text.",
+      "Do keep status and validation feedback readable without motion or color."
+    ],
+    "donts": ["Don't reuse the product photo or split composition on tracking screens or the staff queue."]
+  }
+}

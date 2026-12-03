@@ -1,7 +1,7 @@
 ---
 version: 1
 slug: "src-app-page-tsx"
-primary_target: "src/app/page.tsx"
+primary_target: "src/app/(site)/page.tsx"
 related_targets: []
 ---
 
@@ -11,13 +11,13 @@ Mode: Operate. Scope: the Arabic RTL order screen. Tracking and staff inherit th
 
 ## Direction contract
 
-**THESIS:** Make the order form usable immediately. The approved desktop comp is the reference to reproduce, not a mood board.
+**THESIS:** Make the order form usable immediately. Preserve the approved desktop composition and artwork with a compact, task-first interface.
 
 **OWN-WORLD:** Deep plum navigation and action, warm oatmeal paper, dark Arabic type, an ivory handwritten wordmark, and a branded takeaway cup. Use the measured region map and separate artwork from live labels and controls.
 
 **STORY:** The customer sees Coffee of the Day, limited availability, and the mock price, then enters a first name and cup quantity, sees the total, and submits.
 
-**FIRST VIEWPORT:** Match the approved 1586 × 992 desktop comp: full-width plum header, order form on the left, product and cup photo on the right, torn-paper seam between them. Adapt for phones without making the image crowd out the form.
+**FIRST VIEWPORT:** Keep the approved desktop composition: full-width plum header, order form on the left, product and cup photo on the right, and a torn-paper seam. Use the compact header, typography, and shadcn controls documented in `DESIGN.md` rather than scaling the comp's controls with viewport width. Keep the complete form and submit action within the first viewport at typical laptop sizes. On phones, keep the product panel short and preserve usable touch targets.
 
 **FORM:** Counter Wrap. `seed: none (pinned)`. User approval: “i loved the design in the Counter Wrap image generated i want it exactly like that.”
 
@@ -25,7 +25,7 @@ Mode: Operate. Scope: the Arabic RTL order screen. Tracking and staff inherit th
 
 ## Local references
 
-- Approved desktop comp: `.impeccable/mocks/counter-wrap-approved.png`
+- Original approved desktop comp (composition and artwork reference): `.impeccable/mocks/counter-wrap-approved.png`
 - Authored region map: `.impeccable/build/counter-wrap-regions.json`
 - Measured spec: `.impeccable/build/spec.json`
 
